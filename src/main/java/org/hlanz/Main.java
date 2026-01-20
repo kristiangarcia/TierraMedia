@@ -54,7 +54,7 @@ public class Main {
             legolas.setRaza(elfo);
             personajeDAO.guardar(legolas);
 
-            Personaje galadriel = new Personaje("Galadriel", 7000, "Nenya", 98.5, LocalDate.of(-5000, 1, 1));
+            Personaje galadriel = new Personaje("Galadriel", 7000, "Nenya", 98.5, LocalDate.of(1, 1, 1));
             galadriel.setRaza(elfo);
             personajeDAO.guardar(galadriel);
 
